@@ -53,11 +53,10 @@ async function handleExtraction(
   await mkdir(extractionTarget, { recursive: true });
 
   if (isTar(extractionSource)) {
-    await tar.x({
+    tar.extractSync({
       file: extractionSource,
       cwd: extractionTarget,
-      sync: true,
-      onentry: (entry: any) => {
+      onEntry: (entry: any) => {
         const childAbsolutePath = join(extractionTarget, entry.path);
 
         if (isArchive(childAbsolutePath)) {
