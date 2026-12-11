@@ -56,7 +56,6 @@ async function handleExtraction(
     await tar.x({
       file: extractionSource,
       cwd: extractionTarget,
-      sync: true,
       onentry: (entry: any) => {
         const childAbsolutePath = join(extractionTarget, entry.path);
 
