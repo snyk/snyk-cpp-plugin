@@ -33,7 +33,7 @@
     "@snyk/dep-graph": "^1.31.0",
     "@types/minimatch": "^3.0.5",
     "@types/uuid": "^8.3.4",
-    "adm-zip": "^0.6.1",
+    "adm-zip": "^0.6.2",
     "chalk": "^4.1.2",
     "debug": "^4.4.3",
     "hosted-git-info": "^3.0.8",
